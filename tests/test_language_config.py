@@ -28,4 +28,5 @@ class LanguageConfigTest(unittest.TestCase):
             "preset": {"version": __version__},
             "application": application,
         }
-        return PresetValidator.global_preset(user_config, defaults)["application"]["ui_language"]
+        PresetValidator.global_preset(user_config, defaults)
+        return user_config["application"]["ui_language"]

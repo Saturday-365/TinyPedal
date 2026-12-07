@@ -21,6 +21,7 @@ Constants
 """
 
 import sys
+import time
 from types import MappingProxyType
 
 from .decorator import constantclass
@@ -285,6 +286,7 @@ class FILE:
     EXT_ENERGY = ".energy"
     EXT_FUEL = ".fuel"
     EXT_SECTOR = ".sector"
+    EXT_TPCP = ".tpcp"
     EXT_TPPN = ".tppn"
     EXT_TPTN = ".tptn"
     EXT_STATS = ".stats"
@@ -305,6 +307,7 @@ class FILE:
     # Specific
     FILTER_CONSUMPTION = qfile_filter(EXT_CONSUMPTION, "Consumption History")
     FILTER_GPLINI = qfile_filter(EXT_INI, "GPL Pace Notes")
+    FILTER_TPCP = qfile_filter(EXT_TPCP, "TinyPedal Checkpoints")
     FILTER_TPPN = qfile_filter(EXT_TPPN, "TinyPedal Pace Notes")
     FILTER_TPTN = qfile_filter(EXT_TPTN, "TinyPedal Track Notes")
     FILTER_TYRESTRATEGY = qfile_filter(EXT_TYRESTRATEGY, "TinyPedal Tyre Strategy")
@@ -321,7 +324,7 @@ class FILE:
     STATS_DRIVER = f"driver{EXT_STATS}"
 
     # Log file
-    LOG_APP = f"tinypedal{EXT_LOG}"
+    LOG_APP = f"tinypedal-{time.strftime('%Y-%m-%d-%H-%M-%S')}{EXT_LOG}"
     LOG_PID = f"pid{EXT_LOG}"
 
     # Document file

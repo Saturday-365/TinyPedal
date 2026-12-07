@@ -436,6 +436,10 @@
             <translation>消耗量条背景色</translation>
         </message>
         <message>
+            <source>background_color_corner_number</source>
+            <translation>弯角编号背景颜色</translation>
+        </message>
+        <message>
             <source>background_color_cross_weight</source>
             <translation>对角重量分配背景色</translation>
         </message>
@@ -444,8 +448,36 @@
             <translation>当前背景色</translation>
         </message>
         <message>
+            <source>background_color_current_delta</source>
+            <translation>当前分段时间差背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_current_gain</source>
+            <translation>当前分段领先背景颜色</translation>
+        </message>
+        <message>
             <source>background_color_current_laps</source>
             <translation>当前圈数背景色</translation>
+        </message>
+        <message>
+            <source>background_color_current_loss</source>
+            <translation>当前分段落后背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_current_no_reference</source>
+            <translation>当前分段无参考圈时的背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_current_sector_index</source>
+            <translation>当前分段编号背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_current_sector_time</source>
+            <translation>当前分段用时背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_current_target_time</source>
+            <translation>当前分段目标用时背景颜色</translation>
         </message>
         <message>
             <source>background_color_current_time</source>
@@ -708,8 +740,28 @@
             <translation>上一圈燃油比背景色</translation>
         </message>
         <message>
+            <source>background_color_last_gain</source>
+            <translation>上一分段领先背景颜色</translation>
+        </message>
+        <message>
             <source>background_color_last_laps</source>
             <translation>上一驾驶段圈数背景色</translation>
+        </message>
+        <message>
+            <source>background_color_last_loss</source>
+            <translation>上一分段落后背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_last_no_reference</source>
+            <translation>上一分段无参考圈时的背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_last_sector_index</source>
+            <translation>上一分段编号背景颜色</translation>
+        </message>
+        <message>
+            <source>background_color_last_sector_time</source>
+            <translation>上一分段用时背景颜色</translation>
         </message>
         <message>
             <source>background_color_last_stint_consistency</source>
@@ -738,6 +790,10 @@
         <message>
             <source>background_color_last_stint_wear</source>
             <translation>上一驾驶段磨损背景色</translation>
+        </message>
+        <message>
+            <source>background_color_last_target_time</source>
+            <translation>上一分段目标用时背景颜色</translation>
         </message>
         <message>
             <source>background_color_last_time</source>
@@ -1172,6 +1228,10 @@
             <translation>分段背景色</translation>
         </message>
         <message>
+            <source>background_color_sector_progress_bar</source>
+            <translation>分段进度条背景颜色</translation>
+        </message>
+        <message>
             <source>background_color_session_best</source>
             <translation>当前赛段最佳背景色</translation>
         </message>
@@ -1234,6 +1294,10 @@
         <message>
             <source>background_color_steering_ratio</source>
             <translation>转向传动比背景色</translation>
+        </message>
+        <message>
+            <source>background_color_stint_average</source>
+            <translation>驾驶段平均值背景颜色</translation>
         </message>
         <message>
             <source>background_color_stint_best</source>
@@ -2124,6 +2188,30 @@
             <translation>启动时检查更新</translation>
         </message>
         <message>
+            <source>checkpoint_line</source>
+            <translation>检查点标线</translation>
+        </message>
+        <message>
+            <source>checkpoint_line_color</source>
+            <translation>检查点标线颜色</translation>
+        </message>
+        <message>
+            <source>checkpoint_line_length</source>
+            <translation>检查点标线长度</translation>
+        </message>
+        <message>
+            <source>checkpoint_line_width</source>
+            <translation>检查点标线线宽</translation>
+        </message>
+        <message>
+            <source>checkpoint_reference_lap</source>
+            <translation>检查点参考圈</translation>
+        </message>
+        <message>
+            <source>checkpoints_path</source>
+            <translation>检查点目录</translation>
+        </message>
+        <message>
             <source>circle</source>
             <translation>圆</translation>
         </message>
@@ -2304,6 +2392,30 @@
             <translation>消耗量读数文字对齐</translation>
         </message>
         <message>
+            <source>corner_number</source>
+            <translation>弯角编号</translation>
+        </message>
+        <message>
+            <source>corner_number_font_size</source>
+            <translation>弯角编号字号</translation>
+        </message>
+        <message>
+            <source>corner_number_offset</source>
+            <translation>弯角编号位置偏移</translation>
+        </message>
+        <message>
+            <source>corner_number_outline_color</source>
+            <translation>弯角编号描边颜色</translation>
+        </message>
+        <message>
+            <source>corner_number_outline_width</source>
+            <translation>弯角编号描边宽度</translation>
+        </message>
+        <message>
+            <source>corner_number_padding</source>
+            <translation>弯角编号内边距</translation>
+        </message>
+        <message>
             <source>critical_slip_ratio_color</source>
             <translation>临界轮胎滑移率颜色</translation>
         </message>
@@ -2320,8 +2432,16 @@
             <translation>当前</translation>
         </message>
         <message>
+            <source>current_delta_swap_style</source>
+            <translation>交换当前分段时间差的文字与背景样式</translation>
+        </message>
+        <message>
             <source>current_laps</source>
             <translation>当前圈数</translation>
+        </message>
+        <message>
+            <source>current_sector</source>
+            <translation>当前分段</translation>
         </message>
         <message>
             <source>current_time</source>
@@ -2390,6 +2510,10 @@
         <message>
             <source>custom_steering_wheel_image_file</source>
             <translation>自定义方向盘图像文件</translation>
+        </message>
+        <message>
+            <source>cycle_checkpoint_reference_lap</source>
+            <translation>循环切换检查点参考圈</translation>
         </message>
         <message>
             <source>cycle_deltabest_source</source>
@@ -2596,6 +2720,10 @@
             <translation>磨损的小数位数</translation>
         </message>
         <message>
+            <source>default_checkpoint_splits</source>
+            <translation>默认检查点数</translation>
+        </message>
+        <message>
             <source>deflection_maximum_range</source>
             <translation>轮胎变形量最大范围</translation>
         </message>
@@ -2638,6 +2766,10 @@
         <message>
             <source>delta_consumption_and_end_remaining</source>
             <translation>消耗量差值与结束时剩余量</translation>
+        </message>
+        <message>
+            <source>delta_decimal_places</source>
+            <translation>时间差小数位数</translation>
         </message>
         <message>
             <source>delta_display_range</source>
@@ -2904,6 +3036,10 @@
             <translation>当前显示顺序</translation>
         </message>
         <message>
+            <source>display_order_current_sector</source>
+            <translation>当前分段显示顺序</translation>
+        </message>
+        <message>
             <source>display_order_debugging</source>
             <translation>调试显示顺序</translation>
         </message>
@@ -3062,6 +3198,10 @@
         <message>
             <source>display_order_last</source>
             <translation>上一次显示顺序</translation>
+        </message>
+        <message>
+            <source>display_order_last_sector</source>
+            <translation>上一分段显示顺序</translation>
         </message>
         <message>
             <source>display_order_lateral_g_force</source>
@@ -3262,6 +3402,10 @@
         <message>
             <source>display_order_scheduled_repairs</source>
             <translation>计划维修显示顺序</translation>
+        </message>
+        <message>
+            <source>display_order_sector_progress_bar</source>
+            <translation>分段进度条显示顺序</translation>
         </message>
         <message>
             <source>display_order_sector_time</source>
@@ -4460,6 +4604,10 @@
             <translation>消耗量字体颜色</translation>
         </message>
         <message>
+            <source>font_color_corner_number</source>
+            <translation>弯角编号文字颜色</translation>
+        </message>
+        <message>
             <source>font_color_cross_weight</source>
             <translation>对角重量分配字体颜色</translation>
         </message>
@@ -4468,8 +4616,24 @@
             <translation>当前字体颜色</translation>
         </message>
         <message>
+            <source>font_color_current_delta</source>
+            <translation>当前分段时间差文字颜色</translation>
+        </message>
+        <message>
             <source>font_color_current_laps</source>
             <translation>当前圈数字体颜色</translation>
+        </message>
+        <message>
+            <source>font_color_current_sector_index</source>
+            <translation>当前分段编号文字颜色</translation>
+        </message>
+        <message>
+            <source>font_color_current_sector_time</source>
+            <translation>当前分段用时文字颜色</translation>
+        </message>
+        <message>
+            <source>font_color_current_target_time</source>
+            <translation>当前分段目标用时文字颜色</translation>
         </message>
         <message>
             <source>font_color_current_time</source>
@@ -4768,6 +4932,14 @@
             <translation>上一驾驶段圈数字体颜色</translation>
         </message>
         <message>
+            <source>font_color_last_sector_index</source>
+            <translation>上一分段编号文字颜色</translation>
+        </message>
+        <message>
+            <source>font_color_last_sector_time</source>
+            <translation>上一分段用时文字颜色</translation>
+        </message>
+        <message>
             <source>font_color_last_stint_consistency</source>
             <translation>上一驾驶段稳定性字体颜色</translation>
         </message>
@@ -4794,6 +4966,10 @@
         <message>
             <source>font_color_last_stint_wear</source>
             <translation>上一驾驶段磨损字体颜色</translation>
+        </message>
+        <message>
+            <source>font_color_last_target_time</source>
+            <translation>上一分段目标用时文字颜色</translation>
         </message>
         <message>
             <source>font_color_last_time</source>
@@ -5340,6 +5516,10 @@
             <translation>转向传动比字体颜色</translation>
         </message>
         <message>
+            <source>font_color_stint_average</source>
+            <translation>驾驶段平均值文字颜色</translation>
+        </message>
+        <message>
             <source>font_color_stint_best</source>
             <translation>当前驾驶段最佳字体颜色</translation>
         </message>
@@ -5612,6 +5792,10 @@
             <translation>字体</translation>
         </message>
         <message>
+            <source>font_name_corner_number</source>
+            <translation>弯角编号字体</translation>
+        </message>
+        <message>
             <source>font_offset_vertical</source>
             <translation>字体垂直偏移</translation>
         </message>
@@ -5644,6 +5828,10 @@
             <translation>消耗量字号</translation>
         </message>
         <message>
+            <source>font_size_corner_number</source>
+            <translation>弯角编号字号</translation>
+        </message>
+        <message>
             <source>font_size_rpm</source>
             <translation>转速字号</translation>
         </message>
@@ -5662,6 +5850,10 @@
         <message>
             <source>font_weight_consumption</source>
             <translation>消耗量字重</translation>
+        </message>
+        <message>
+            <source>font_weight_corner_number</source>
+            <translation>弯角编号字重</translation>
         </message>
         <message>
             <source>font_weight_gear</source>
@@ -5948,6 +6140,10 @@
             <translation>完好度读数</translation>
         </message>
         <message>
+            <source>inverted_progress</source>
+            <translation>反向进度</translation>
+        </message>
+        <message>
             <source>inverted_trailing</source>
             <translation>反向显示跟车距离</translation>
         </message>
@@ -6008,6 +6204,10 @@
             <translation>上一圈差值</translation>
         </message>
         <message>
+            <source>last_delta_swap_style</source>
+            <translation>交换上一分段时间差的文字与背景样式</translation>
+        </message>
+        <message>
             <source>last_file_path</source>
             <translation>上次文件路径</translation>
         </message>
@@ -6038,6 +6238,10 @@
         <message>
             <source>last_laps</source>
             <translation>上一驾驶段圈数</translation>
+        </message>
+        <message>
+            <source>last_sector</source>
+            <translation>上一分段</translation>
         </message>
         <message>
             <source>last_stint_consistency</source>
@@ -6448,6 +6652,10 @@
             <translation>最大侧偏角差值</translation>
         </message>
         <message>
+            <source>maximum_stint_average_samples</source>
+            <translation>计算驾驶段平均值的最大采样圈数</translation>
+        </message>
+        <message>
             <source>maximum_tyres</source>
             <translation>轮胎数量上限</translation>
         </message>
@@ -6574,10 +6782,6 @@
         <message>
             <source>module_notes</source>
             <translation>路书与笔记</translation>
-        </message>
-        <message>
-            <source>module_relative</source>
-            <translation>相对位置计算</translation>
         </message>
         <message>
             <source>module_sectors</source>
@@ -8028,6 +8232,14 @@
             <translation>最佳分段成绩目录</translation>
         </message>
         <message>
+            <source>sector_index</source>
+            <translation>分段编号</translation>
+        </message>
+        <message>
+            <source>sector_index_prefix</source>
+            <translation>分段编号前缀</translation>
+        </message>
+        <message>
             <source>sector_line</source>
             <translation>分段线</translation>
         </message>
@@ -8042,6 +8254,22 @@
         <message>
             <source>sector_line_width</source>
             <translation>分段线宽</translation>
+        </message>
+        <message>
+            <source>sector_progress_bar</source>
+            <translation>分段进度条</translation>
+        </message>
+        <message>
+            <source>sector_progress_bar_color</source>
+            <translation>分段进度条颜色</translation>
+        </message>
+        <message>
+            <source>sector_progress_bar_height</source>
+            <translation>分段进度条高度</translation>
+        </message>
+        <message>
+            <source>sector_progress_bar_width</source>
+            <translation>分段进度条宽度</translation>
         </message>
         <message>
             <source>sector_time</source>
@@ -8296,6 +8524,10 @@
             <translation>显示中心标记</translation>
         </message>
         <message>
+            <source>show_checkpoint_line</source>
+            <translation>显示检查点标线</translation>
+        </message>
+        <message>
             <source>show_circle_background</source>
             <translation>显示圆形背景</translation>
         </message>
@@ -8412,12 +8644,20 @@
             <translation>显示消耗量读数</translation>
         </message>
         <message>
+            <source>show_corner_number</source>
+            <translation>显示弯角编号</translation>
+        </message>
+        <message>
             <source>show_cross_weight</source>
             <translation>显示对角重量分配</translation>
         </message>
         <message>
             <source>show_current</source>
             <translation>显示当前</translation>
+        </message>
+        <message>
+            <source>show_current_sector</source>
+            <translation>显示当前分段</translation>
         </message>
         <message>
             <source>show_current_speed_while_limiter_on</source>
@@ -8772,6 +9012,10 @@
             <translation>反向显示踏板输入</translation>
         </message>
         <message>
+            <source>show_inverted_progress</source>
+            <translation>反向显示进度</translation>
+        </message>
+        <message>
             <source>show_inverted_rpm</source>
             <translation>反向显示转速</translation>
         </message>
@@ -8814,6 +9058,10 @@
         <message>
             <source>show_last_impact_cone</source>
             <translation>显示上次碰撞方向扇区</translation>
+        </message>
+        <message>
+            <source>show_last_sector</source>
+            <translation>显示上一分段</translation>
         </message>
         <message>
             <source>show_lateral_g_force</source>
@@ -9216,8 +9464,20 @@
             <translation>显示计划维修</translation>
         </message>
         <message>
+            <source>show_sector_index</source>
+            <translation>显示分段编号</translation>
+        </message>
+        <message>
             <source>show_sector_line</source>
             <translation>显示分段线</translation>
+        </message>
+        <message>
+            <source>show_sector_progress_bar</source>
+            <translation>显示分段进度条</translation>
+        </message>
+        <message>
+            <source>show_sector_time</source>
+            <translation>显示分段用时</translation>
         </message>
         <message>
             <source>show_session_best</source>
@@ -9328,6 +9588,10 @@
             <translation>显示转向传动比</translation>
         </message>
         <message>
+            <source>show_stint_average</source>
+            <translation>显示当前驾驶段平均值</translation>
+        </message>
+        <message>
             <source>show_stint_best</source>
             <translation>显示当前驾驶段最佳</translation>
         </message>
@@ -9354,6 +9618,10 @@
         <message>
             <source>show_system_performance</source>
             <translation>显示系统性能</translation>
+        </message>
+        <message>
+            <source>show_target_time</source>
+            <translation>显示目标用时</translation>
         </message>
         <message>
             <source>show_tc</source>
@@ -10022,6 +10290,10 @@
         <message>
             <source>steering_wheel</source>
             <translation>方向盘</translation>
+        </message>
+        <message>
+            <source>stint_average</source>
+            <translation>驾驶段平均值</translation>
         </message>
         <message>
             <source>stint_best</source>
@@ -11195,6 +11467,10 @@
             <translation>制动磨损</translation>
         </message>
         <message>
+            <source>checkpoint</source>
+            <translation>检查点计时</translation>
+        </message>
+        <message>
             <source>class_fields</source>
             <translation>组别信息</translation>
         </message>
@@ -11309,10 +11585,6 @@
         <message>
             <source>module_notes</source>
             <translation>路书与笔记</translation>
-        </message>
-        <message>
-            <source>module_relative</source>
-            <translation>相对位置计算</translation>
         </message>
         <message>
             <source>module_sectors</source>
@@ -11884,6 +12156,10 @@
             <translation>更换</translation>
         </message>
         <message>
+            <source>checkpoint</source>
+            <translation>检查点</translation>
+        </message>
+        <message>
             <source>Class name</source>
             <translation>组别名称</translation>
         </message>
@@ -12141,6 +12417,10 @@
         <message>
             <source>Text file</source>
             <translation>文本文件</translation>
+        </message>
+        <message>
+            <source>TinyPedal Checkpoints</source>
+            <translation>TinyPedal 检查点</translation>
         </message>
         <message>
             <source>TinyPedal Pace Notes</source>

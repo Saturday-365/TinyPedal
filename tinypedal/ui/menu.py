@@ -27,6 +27,7 @@ from PySide2.QtWidgets import QMenu, QMessageBox
 
 from .. import api, app_signal, cfg, mctrl, octrl, updater
 from ..constant import API, APP, CONFIG, PLATFORM
+from ..userfile import track_notes
 from .about import About
 from .brake_editor import BrakeEditor
 from .config import FontConfig, UserConfig
@@ -35,6 +36,7 @@ from .fuel_calculator import FuelCalculator
 from .heatmap_editor import HeatmapEditor
 from .i18n import option_label, value_label
 from .log_info import LogInfo
+from .track_corner_editor import TrackCornerEditor
 from .track_info_editor import TrackInfoEditor
 from .track_map_viewer import TrackMapViewer
 from .track_notes_editor import TrackNotesEditor
@@ -592,9 +594,16 @@ class ToolsMenu(QMenu):
 
         editor_classes = self.addAction(self.tr("Vehicle Class Editor"))
         editor_classes.triggered.connect(self.open_editor_classes)
+        self.addSeparator()
 
         editor_trackinfo = self.addAction(self.tr("Track Info Editor"))
         editor_trackinfo.triggered.connect(self.open_editor_trackinfo)
+
+        editor_checkpoints = self.addAction(self.tr("Checkpoint Editor"))
+        editor_checkpoints.triggered.connect(self.open_editor_checkpoints)
+
+        editor_trackcorner = self.addAction(self.tr("Track Corner Editor"))
+        editor_trackcorner.triggered.connect(self.open_editor_trackcorner)
 
         editor_tracknotes = self.addAction(self.tr("Track Notes Editor"))
         editor_tracknotes.triggered.connect(self.open_editor_tracknotes)
@@ -649,9 +658,26 @@ class ToolsMenu(QMenu):
         _dialog = TrackInfoEditor(self._parent)
         _dialog.show()
 
+    def open_editor_trackcorner(self):
+        """Edit track corner"""
+        _dialog = TrackCornerEditor(self._parent)
+        _dialog.show()
+
     def open_editor_tracknotes(self):
         """Edit track notes"""
-        _dialog = TrackNotesEditor(self._parent)
+        _dialog = TrackNotesEditor(
+            self._parent,
+            title=self.tr("Track Notes Editor"),
+        )
+        _dialog.show()
+
+    def open_editor_checkpoints(self):
+        """Edit checkpoints"""
+        _dialog = TrackNotesEditor(
+            self._parent,
+            title=self.tr("Checkpoint Editor"),
+            notes_type=track_notes.NOTESTYPE_CHECKPOINT,
+        )
         _dialog.show()
 
 

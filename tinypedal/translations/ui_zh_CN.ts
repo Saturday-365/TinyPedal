@@ -883,6 +883,14 @@ Delta: {height:.3f}m</source>
             <source>{direction} {grade}</source>
             <translation>{direction}（{grade}）</translation>
         </message>
+        <message>
+            <source>From Session</source>
+            <translation>从当前会话加载</translation>
+        </message>
+        <message>
+            <source>From File</source>
+            <translation>从文件加载</translation>
+        </message>
     </context>
     <context>
         <name>MetaDataEditor</name>
@@ -1416,10 +1424,6 @@ Delta: {height:.3f}m</source>
             <translation>未选择备份文件。</translation>
         </message>
         <message>
-            <source>Delete &lt;b&gt;{selected_filename}&lt;/b&gt; preset permanently?&lt;br&gt;&lt;br&gt;This cannot be undone!</source>
-            <translation>永久删除预设 &lt;b&gt;{selected_filename}&lt;/b&gt;？&lt;br&gt;&lt;br&gt;此操作无法撤销！</translation>
-        </message>
-        <message>
             <source>Selected backup file is invalid and cannot be restored.</source>
             <translation>所选备份文件无效，无法恢复。</translation>
         </message>
@@ -1430,6 +1434,14 @@ Delta: {height:.3f}m</source>
         <message>
             <source>Restore Style Preset</source>
             <translation>恢复样式预设</translation>
+        </message>
+        <message>
+            <source>Delete selected preset permanently?&lt;br&gt;&lt;br&gt;This cannot be undone!</source>
+            <translation>永久删除所选预设？&lt;br&gt;&lt;br&gt;此操作无法撤销！</translation>
+        </message>
+        <message>
+            <source>You can only restore one backup file at a time.</source>
+            <translation>每次只能还原一个备份文件。</translation>
         </message>
     </context>
     <context>
@@ -1626,6 +1638,145 @@ Delta: {height:.3f}m</source>
             <source>Track Notes Editor</source>
             <translation>赛道笔记编辑器</translation>
         </message>
+        <message>
+            <source>Checkpoint Editor</source>
+            <translation>检查点编辑器</translation>
+        </message>
+        <message>
+            <source>Track Corner Editor</source>
+            <translation>赛道弯角编辑器</translation>
+        </message>
+    </context>
+    <context>
+        <name>TrackCornerEditor</name>
+        <message>
+            <source>Track Corner Editor</source>
+            <translation>赛道弯角编辑器</translation>
+        </message>
+        <message>
+            <source>From Map</source>
+            <translation>从地图读取</translation>
+        </message>
+        <message>
+            <source>From Telemetry</source>
+            <translation>从遥测读取</translation>
+        </message>
+        <message>
+            <source>Set Pos</source>
+            <translation>设置位置</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空白条目</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>添加</translation>
+        </message>
+        <message>
+            <source>Sort</source>
+            <translation>排序</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>删除</translation>
+        </message>
+        <message>
+            <source>Offset</source>
+            <translation>偏移</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>保存</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Left</source>
+            <translation>左侧</translation>
+        </message>
+        <message>
+            <source>Right</source>
+            <translation>右侧</translation>
+        </message>
+        <message>
+            <source>Select &lt;b&gt;one or more values&lt;/b&gt; from &lt;b&gt;distance&lt;/b&gt; column to apply offset.</source>
+            <translation>请在&lt;b&gt;距离&lt;/b&gt;列选择&lt;b&gt;一个或多个值&lt;/b&gt;，再应用偏移。</translation>
+        </message>
+        <message>
+            <source>Error</source>
+            <translation>错误</translation>
+        </message>
+        <message>
+            <source>from map</source>
+            <translation>从地图读取并</translation>
+        </message>
+        <message>
+            <source>from telemetry</source>
+            <translation>从遥测读取并</translation>
+        </message>
+        <message>
+            <source>Select &lt;b&gt;one value&lt;/b&gt; from &lt;b&gt;distance&lt;/b&gt; column to set position.</source>
+            <translation>请在&lt;b&gt;距离&lt;/b&gt;列选择&lt;b&gt;一个值&lt;/b&gt;，再设置位置。</translation>
+        </message>
+        <message>
+            <source>Set position at &lt;b&gt;{position}&lt;/b&gt; {source}?</source>
+            <translation>确定{source}设置位置为 &lt;b&gt;{position}&lt;/b&gt;？</translation>
+        </message>
+        <message>
+            <source>Track map is not loaded.</source>
+            <translation>尚未加载赛道地图。</translation>
+        </message>
+        <message>
+            <source>No data selected.</source>
+            <translation>未选择数据。</translation>
+        </message>
+        <message>
+            <source>&lt;b&gt;Delete selected rows?&lt;/b&gt;</source>
+            <translation>&lt;b&gt;删除所选行？&lt;/b&gt;</translation>
+        </message>
+        <message>
+            <source>Track corner number saved for:&lt;br&gt;&lt;b&gt;{filename}&lt;/b&gt;</source>
+            <translation>已保存赛道 &lt;b&gt;{filename}&lt;/b&gt; 的弯角编号。</translation>
+        </message>
+        <message>
+            <source>Saved</source>
+            <translation>保存完成</translation>
+        </message>
+        <message>
+            <source>Highlight on Map</source>
+            <translation>在地图中高亮</translation>
+        </message>
+        <message>
+            <source>Set from Map</source>
+            <translation>从地图读取</translation>
+        </message>
+        <message>
+            <source>Set from Telemetry</source>
+            <translation>从遥测读取</translation>
+        </message>
+        <message>
+            <source>Insert Row Above</source>
+            <translation>在上方插入一行</translation>
+        </message>
+        <message>
+            <source>Insert Row Below</source>
+            <translation>在下方插入一行</translation>
+        </message>
+        <message>
+            <source>Delete Rows</source>
+            <translation>删除行</translation>
+        </message>
+        <message>
+            <source>Distance</source>
+            <translation>距离</translation>
+        </message>
+        <message>
+            <source>Alignment</source>
+            <translation>编号位置</translation>
+        </message>
     </context>
     <context>
         <name>TrackInfoEditor</name>
@@ -1708,10 +1859,6 @@ Delta: {height:.3f}m</source>
     <context>
         <name>TrackNotesEditor</name>
         <message>
-            <source>Track Notes Editor</source>
-            <translation>赛道笔记编辑器</translation>
-        </message>
-        <message>
             <source>Hide Map</source>
             <translation>隐藏地图</translation>
         </message>
@@ -1754,10 +1901,6 @@ Delta: {height:.3f}m</source>
         <message>
             <source>Add</source>
             <translation>添加</translation>
-        </message>
-        <message>
-            <source>Insert</source>
-            <translation>插入</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -1848,10 +1991,6 @@ Delta: {height:.3f}m</source>
             <translation>打开笔记</translation>
         </message>
         <message>
-            <source>Cannot open selected file.&lt;br&gt;&lt;br&gt;Invalid notes file.</source>
-            <translation>无法打开所选文件。&lt;br&gt;&lt;br&gt;笔记文件无效。</translation>
-        </message>
-        <message>
             <source>Select &lt;b&gt;one or more values&lt;/b&gt; from &lt;b&gt;distance&lt;/b&gt; column to apply offset.</source>
             <translation>请在&lt;b&gt;距离&lt;/b&gt;列选择&lt;b&gt;一个或多个值&lt;/b&gt;，再应用偏移。</translation>
         </message>
@@ -1898,6 +2037,38 @@ Delta: {height:.3f}m</source>
         <message>
             <source>Clear all tags from selected notes?</source>
             <translation>清除所选笔记的全部标签？</translation>
+        </message>
+        <message>
+            <source>Load Checkpoints From Session</source>
+            <translation>加载当前会话的检查点</translation>
+        </message>
+        <message>
+            <source>New Checkpoints</source>
+            <translation>新建检查点</translation>
+        </message>
+        <message>
+            <source>Open Checkpoints</source>
+            <translation>打开检查点</translation>
+        </message>
+        <message>
+            <source>Load Pace Notes From Session</source>
+            <translation>加载当前会话的路书</translation>
+        </message>
+        <message>
+            <source>Load Track Notes From Session</source>
+            <translation>加载当前会话的赛道笔记</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空白条目</translation>
+        </message>
+        <message>
+            <source>Checkpoints</source>
+            <translation>检查点</translation>
+        </message>
+        <message>
+            <source>Cannot open selected file.&lt;br&gt;&lt;br&gt;File not found or invalid.</source>
+            <translation>无法打开所选文件。&lt;br&gt;&lt;br&gt;文件不存在或格式无效。</translation>
         </message>
     </context>
     <context>

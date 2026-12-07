@@ -73,22 +73,23 @@ class MapCoords:
     """Map coords data
 
     Attributes:
-        coords: x,y coordinates list.
-        dists: distance,elevation list.
+        coords: (x, y) coordinates list.
+        dists: (distance, elevation) list.
+        corners: (corner distance, align left) list, optional.
         sectors: sector node index reference list.
     """
 
     coords: tuple[tuple[float, float], ...] = ()
     dists: tuple[tuple[float, float], ...] = ()
+    corners: tuple[tuple[int, int], ...] = ()
     sectors: tuple[int, ...] = ()
 
     def is_valid(self) -> bool:
         """Is valid data"""
         return (
-            len(self.coords) >= 10
-            and len(self.dists) >= 10
+            len(self.coords) == len(self.dists) >= 10
             and len(self.sectors) == 2
-            and self.sectors[0] < self.sectors[1]
+            and 0 < self.sectors[0] < self.sectors[1] < len(self.coords) - 2
         )
 
     def clear(self):
@@ -393,15 +394,14 @@ class SpeedTrap:
 
         # Center distance to speed trap position
         distance_into = circular_position_relative(track_length, speedtrap_distance, distance_into)
-
-        if self._record_next:
-            # Distance before speed trap
-            if 0 > distance_into:
-                self._distance_before = distance_into
-                self._speed_before = speed
-            else:
-                # Distance after speed trap
-                if distance_into - self._distance_before < 200:
+        if -200 < distance_into < 200:
+            if self._record_next:
+                # Distance before speed trap
+                if 0 > distance_into:
+                    self._distance_before = distance_into
+                    self._speed_before = speed
+                else:
+                    # Distance after speed trap
                     self.speed = linear_interp(
                         0,
                         self._distance_before,
@@ -409,10 +409,10 @@ class SpeedTrap:
                         distance_into,
                         speed,
                     )
-                # Turn off record until distance circles back
-                self._record_next = False
-        elif 0 > distance_into:
-            self._record_next = True
+                    # Turn off record until distance circles back
+                    self._record_next = False
+            elif 0 > distance_into:
+                self._record_next = True
 
 
 @slotclass
@@ -436,7 +436,7 @@ class PitTimer:
     pitting: bool = False
     laps: int = 0
 
-    def update(self, in_pit: int, elapsed_time: float, laps_done: int, speed: float):
+    def update(self, in_pit: int, elapsed_time: float, laps_done: int, is_stopped: bool):
         """Calculate pit time
 
         Pit state: 0 = not in pit, 1 = in pit, 2 = in garage.
@@ -466,7 +466,7 @@ class PitTimer:
                 # Total elapsed time in pit
                 self.elapsed += elapsed_time - self._pitin_time
                 # Total stopped time in pit
-                if speed < 0.1:
+                if is_stopped:
                     self.stopped += elapsed_time - self._pitstop_time
             # Reset delta
             self._pitin_time = elapsed_time
@@ -507,6 +507,7 @@ class VehicleData:
     lastLapTime: float = DATA.MAX_SECONDS
     estimatedLapTime: float = DATA.MAX_SECONDS
     estimatedTimeIntoLap: float = 0.0
+    distanceIntoLap: float = 0.0
     currentLapProgress: float = 0.0
     totalLapProgress: float = 0.0
     totalLapCompleted: int = 0
@@ -518,9 +519,8 @@ class VehicleData:
     gapBehindLeaderInClass: float = 0.0
     isLapped: float = 0.0
     isYellow: bool = False
-    isValidLap: bool = False
     finishState: int = 0
-    inPit: int = 0
+    inPit: int = -1
     isClassFastestLastLap: bool = False
     numPitStops: int = 0
     penaltyType: int = 0
@@ -549,10 +549,26 @@ class VehicleData:
 
 
 @slotclass
+class CheckpointInfo:
+    """Checkpoint output data
+
+    Attributes:
+        positions: sorted checkpoint positions (meters) of current track.
+        names: checkpoint names (same order as positions), empty if not set.
+    """
+
+    positions: tuple[float, ...] = ()
+    names: tuple[str, ...] = ()
+
+
+@slotclass
 class DeltaInfo:
     """Delta output data"""
 
     deltaBestData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
+    deltaSessionData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
+    deltaStintData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
+    deltaLastData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
     deltaBest: float = 0.0
     deltaLast: float = 0.0
     deltaSession: float = 0.0
@@ -658,6 +674,7 @@ class MappingInfo:
     coordinates: tuple[tuple[float, float], ...] = ()
     elevations: tuple[tuple[float, float], ...] = ()
     sectors: tuple[int, ...] = ()
+    corners: tuple[int, ...] = ()
     lastModified: float = 0.0
     # Track info
     speedTrapPosition: float = 0.0
@@ -866,6 +883,7 @@ class WheelsInfo:
 class ModuleInfo:
     """Modules output data"""
 
+    checkpoint: CheckpointInfo = df_wrap(CheckpointInfo)
     delta: DeltaInfo = df_wrap(DeltaInfo)
     energy: FuelInfo = df_wrap(FuelInfo)
     force: ForceInfo = df_wrap(ForceInfo)

@@ -128,6 +128,7 @@ class DialogSingletonError:
         self._message(parent)
 
 
+# Custom widget
 class CompactButton(QPushButton):
     """Compact button style"""
 
@@ -136,6 +137,13 @@ class CompactButton(QPushButton):
         self.setFixedWidth(
             self.fontMetrics().boundingRect(text).width() + UIScaler.size(1 + has_menu)
         )
+
+
+class NoScrollComboBox(QComboBox):
+    """No wheel scroll QComboBox"""
+
+    def wheelEvent(self, event):
+        """Ingore wheel scroll selection"""
 
 
 # Dialog class
