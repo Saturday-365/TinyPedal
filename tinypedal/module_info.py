@@ -565,6 +565,7 @@ class CheckpointInfo:
 class DeltaInfo:
     """Delta output data"""
 
+    dataReset: int = -1
     deltaBestData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
     deltaSessionData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT
     deltaStintData: tuple[tuple[float, ...], ...] = DATA.DELTA_DEFAULT

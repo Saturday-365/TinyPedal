@@ -217,6 +217,8 @@ def build_exe_pyside2(dist_path: str) -> None:
         FILE.DOC_CHANGELOG,
         FILE.DOC_USERGUIDE,
         FILE.DOC_CONTRIBUTORS,
+        f"{FILE.PATH_DOC}sectors-pro.png",
+        f"{FILE.PATH_DOC}sectors-pro-last.png",
     ]
     QT_PLATFORMS = [
         f"{PYTHON_PATH}/Lib/site-packages/PySide2/plugins/platforms/qwindows.dll",
@@ -327,6 +329,8 @@ def build_exe_pyside6(dist_path: str) -> None:
         FILE.DOC_CHANGELOG,
         FILE.DOC_USERGUIDE,
         FILE.DOC_CONTRIBUTORS,
+        f"{FILE.PATH_DOC}sectors-pro.png",
+        f"{FILE.PATH_DOC}sectors-pro-last.png",
     ]
     QT_PLATFORMS = [
         f"{PYTHON_PATH}/Lib/site-packages/PySide6/plugins/platforms/qwindows.dll",

@@ -264,6 +264,10 @@
             <translation>激活计时背景色</translation>
         </message>
         <message>
+            <source>background_color_active_sector</source>
+            <translation>当前赛段背景色</translation>
+        </message>
+        <message>
             <source>background_color_active_timer</source>
             <translation>当前计时背景色</translation>
         </message>
@@ -4056,6 +4060,10 @@
             <translation>启用备注自动换行</translation>
         </message>
         <message>
+            <source>enable_custom_checkpoints</source>
+            <translation>使用自定义检查点划分小段</translation>
+        </message>
+        <message>
             <source>enable_double_side_led</source>
             <translation>启用双边指示灯</translation>
         </message>
@@ -4094,6 +4102,10 @@
         <message>
             <source>enable_manual_file_selector</source>
             <translation>手动选择路书文件</translation>
+        </message>
+        <message>
+            <source>enable_mini_sector_saving</source>
+            <translation>保存小段最佳纪录</translation>
         </message>
         <message>
             <source>enable_multi_class_split_mode</source>
@@ -6688,6 +6700,42 @@
             <translation>中部</translation>
         </message>
         <message>
+            <source>mini_sector_bar_gap</source>
+            <translation>小段色条间距</translation>
+        </message>
+        <message>
+            <source>mini_sector_bar_height</source>
+            <translation>小段色条高度</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_current</source>
+            <translation>当前小段进度颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_no_reference</source>
+            <translation>无参考纪录的小段颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_normal</source>
+            <translation>未刷新小段最佳的颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_pending</source>
+            <translation>未完成的小段颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_personal_best</source>
+            <translation>刷新个人历史小段最佳的颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_session_best</source>
+            <translation>刷新本次会话小段最佳的颜色</translation>
+        </message>
+        <message>
+            <source>mini_sector_color_slow</source>
+            <translation>明显慢于历史小段最佳的颜色</translation>
+        </message>
+        <message>
             <source>minimize_to_tray</source>
             <translation>最小化到系统托盘</translation>
         </message>
@@ -6902,6 +6950,10 @@
         <message>
             <source>number_of_less_laps</source>
             <translation>较少圈数的方案数</translation>
+        </message>
+        <message>
+            <source>number_of_mini_sectors</source>
+            <translation>每个赛段的小段数量（1–24）</translation>
         </message>
         <message>
             <source>number_of_more_laps</source>
@@ -8232,6 +8284,10 @@
             <translation>最佳分段成绩目录</translation>
         </message>
         <message>
+            <source>sector_delta</source>
+            <translation>赛段时间差</translation>
+        </message>
+        <message>
             <source>sector_index</source>
             <translation>分段编号</translation>
         </message>
@@ -8278,6 +8334,10 @@
         <message>
             <source>sectors</source>
             <translation>分段计时</translation>
+        </message>
+        <message>
+            <source>sectors_pro</source>
+            <translation>分段计时 Pro</translation>
         </message>
         <message>
             <source>select_next_api</source>
@@ -9464,6 +9524,10 @@
             <translation>显示计划维修</translation>
         </message>
         <message>
+            <source>show_sector_delta</source>
+            <translation>显示赛段时间差</translation>
+        </message>
+        <message>
             <source>show_sector_index</source>
             <translation>显示分段编号</translation>
         </message>
@@ -9974,6 +10038,10 @@
         <message>
             <source>slope_info</source>
             <translation>坡度信息</translation>
+        </message>
+        <message>
+            <source>slow_threshold_percent</source>
+            <translation>明显落后阈值（比历史最佳慢 %）</translation>
         </message>
         <message>
             <source>slower</source>
@@ -11665,6 +11733,10 @@
         <message>
             <source>sectors</source>
             <translation>分段计时</translation>
+        </message>
+        <message>
+            <source>sectors_pro</source>
+            <translation>分段计时 Pro</translation>
         </message>
         <message>
             <source>session</source>

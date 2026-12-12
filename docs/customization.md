@@ -4142,6 +4142,41 @@ Set extra digits for sector time display.
 [**`Back to Top`**](#)
 
 
+## Sectors Pro
+**This widget displays mini-sector comparisons in three columns, one for each official sector.**
+
+Enable the [Delta Module](#delta-module) to compare and save valid laps. The widget uses the player's own times only. It reads the sector lines from a saved track map or learns them when you drive through S1 and S2. Without a map, allow one lap for calibration.
+
+    number_of_mini_sectors
+Split each sector into equal distances (1–24, default 6).
+
+    enable_custom_checkpoints
+Use the track's [checkpoints](#checkpoints) file instead of equal splits when available. Sector lines and the finish line are always included.
+
+    mini_sector_color_*
+Each block compares the time through that section with your previous records. Purple means a new personal best, green means a new session best, red means a significant loss and yellow means any other completed split. The first matching rule wins. Light gray indicates no reference, dark gray indicates an unfinished split and white marks your current progress. All colors can be changed independently.
+
+    slow_threshold_percent
+Set the percentage of extra time relative to your best for the same mini-sector that triggers red. At the default 10%, a 5.000 second record gives a threshold of 5.500 seconds.
+
+    enable_mini_sector_saving
+Save records for each track, vehicle class and split layout in the sector best folder as `*.microsectors.json`. Existing best lap traces can supply initial split times. Only completed valid laps from the Delta Module update the saved records.
+
+    deltabest_source
+Select the lap used for the top reference time and each sector's cumulative gap at its last completed split. Choices are personal best (PB), session best (SES), stint best (ST) and previous lap (PREV). This setting does not change the block colors.
+
+    show_laptime
+Show the reference and current lap times.
+
+    show_sector_delta
+Show the time difference for each sector.
+
+    freeze_duration
+Keep the last confirmed lap visible for 0–30 seconds (default 5). Timing continues during this period.
+
+[**`Back to Top`**](#)
+
+
 ## Session
 **This widget displays system clock, session name, timing, lap number, overall position info.**
 

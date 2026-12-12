@@ -207,6 +207,8 @@ def calc_delta_time(
             output.deltaSessionData = delta_array_session
             output.deltaStintData = delta_array_stint
             output.deltaLastData = delta_array_last
+            # 标记本次车辆重置的数据已加载，避免浮窗读取上次会话的参考圈。
+            output.dataReset = reset
 
         # Read telemetry
         lap_number = api.read.lap.completed()

@@ -1,4 +1,46 @@
-# TinyPedal - racing simulation overlay
+# TinyPedal 双语版 · Sectors Pro
+
+[下载 Windows x64 双语版](https://github.com/Saturday-365/TinyPedal/releases) · [English quick start](#quick-start) · [原版项目](https://github.com/TinyPedal/TinyPedal) · [贡献者](./docs/contributors.md)
+
+这是 [TinyPedal](https://github.com/TinyPedal/TinyPedal) 的社区分支。感谢原作者和所有贡献者。本分支增加了简体中文与英文桌面界面切换、中文右键菜单和独立的**分段计时 Pro** 组件。游戏内读数保留英文缩写。
+
+This community fork adds a Simplified Chinese / English desktop interface, localized context menus and the optional **Sectors Pro** widget. In-game labels stay in English. Use the [fork releases](https://github.com/Saturday-365/TinyPedal/releases) for Windows builds or the `feature/i18n` branch for source.
+
+## Windows 快速上手
+
+1. 在 [Releases](https://github.com/Saturday-365/TinyPedal/releases) 的 **Assets** 下下载文件名以 `windows-x64.zip` 结尾的程序包。解压到独立的可写目录，运行 `TinyPedal\tinypedal.exe`。
+2. 首次启动默认显示英文。打开 **Config → Application → Language (Restart Required)**，选择 **简体中文**，保存后完全退出并重新启动。切回英文时打开 **设置 → 应用程序 → 语言（重启后生效）**。
+3. 游戏使用无边框或窗口模式。LMU 玩家请在游戏的 **Settings → Gameplay** 中开启 **Enable Plugins**。其他游戏见[接入说明](#supported-sims)。
+4. 在 **模块** 中确认 **圈速差值** 已启用，再到 **组件** 勾选 **分段计时 Pro**。默认上赛道后显示浮窗。原有的 **分段计时** 可以继续单独使用。
+
+**升级已有版本**　先从托盘退出 TinyPedal，备份原目录和 `%APPDATA%\TinyPedal`。将压缩包内 `TinyPedal` 文件夹中的全部程序文件和子目录合并覆盖到旧版 `tinypedal.exe` 所在目录。保留 `settings`、`deltabest`、`trackmap`、`checkpoints` 等个人数据目录。若修改过用户路径，请一并备份自定义目录。
+
+## 分段计时 Pro · Sectors Pro
+
+| 行驶中 · Live | 完圈后 · Last lap |
+| --- | --- |
+| ![行驶至 S2，白色指针标出当前进度](./docs/sectors-pro.png) | ![完圈后三个赛段的时间差与小段颜色](./docs/sectors-pro-last.png) |
+
+上图为模拟遥测下的组件截图。每栏对应一个官方赛段，默认按距离等分为 **6 个小段**。色块按通过该小段的**用时**判定，只比较你自己的成绩。数字显示本赛段截至最近一个已完成小段，相对参考圈累计快慢了多少秒。图中 `S2 -0.150` 表示第二赛段目前快了 0.150 秒。
+
+Each column shows one sector. The blocks compare your own elapsed time over each split. The signed gap compares the completed part of that sector with the selected reference lap. The screenshots use simulated telemetry.
+
+| 默认颜色 | 判定规则 | Meaning |
+| --- | --- | --- |
+| 紫色 | 刷新个人历史小段最佳 | New personal best |
+| 绿色 | 刷新本次会话小段最佳 | New session best |
+| 红色 | 比个人历史小段最佳用时多 10% 或以上 | At least 10% slower than your best |
+| 黄色 | 其他已完成且有参考纪录的小段 | Other completed split with a reference |
+| 白色 | 当前小段进度 | Current progress |
+| 浅灰 / 深灰 | 暂无参考纪录 / 尚未完成 | No reference / Pending |
+
+判定按表中前四行的顺序进行。例如历史最佳为 5.000 秒，默认从 5.500 秒起显示红色。如果同时刷新本次会话最佳，则优先显示绿色。颜色、落后阈值、小段数量（1–24）和完圈停留时间（默认 5 秒）均可调整。也可以启用自定义检查点，按赛道的 `.tpcp` 文件划分小段。
+
+**第一次上赛道时色条是灰色的？** 没有赛道地图时，先驶过 S1 和 S2 的计时线。已有个人最快圈数据可提供初始参考，否则请先完成一个有效圈。开启保存后，组件按赛道、车辆组别和小段划分分别记录成绩，默认保存在 `deltabest\*.microsectors.json`。只有经圈速差值模块确认的有效完整圈才会更新文件。
+
+Purple takes priority over green, then red, then yellow. If there is no map or saved reference, complete a valid lap to learn the sector lines and establish a baseline. See [Sectors Pro settings](./docs/customization.md#sectors-pro) for split counts, checkpoints, colors and reference laps.
+
+## About TinyPedal
 
 TinyPedal is a Free and Open Source telemetry overlay application for racing simulation.
 
@@ -9,7 +51,7 @@ Currently supports `Assetto Corsa Competizione`, `Le Mans Ultimate`, `rFactor 2`
 **TinyPedal is nonprofit project, developed and maintained by sim racing enthusiasts and volunteers.**\
 See [docs\contributors.md](./docs/contributors.md) file for full list of developers and contributors.
 
-[Download](https://github.com/TinyPedal/TinyPedal/releases) -
+[Upstream releases](https://github.com/TinyPedal/TinyPedal/releases) -
 [Quick Start](#quick-start) -
 [FAQ](https://github.com/TinyPedal/TinyPedal/wiki/Frequently-Asked-Questions) -
 [User Guide](https://github.com/TinyPedal/TinyPedal/wiki/User-Guide) -
@@ -114,7 +156,7 @@ Note, if game cannot generate `rFactor2SharedMemoryMapPlugin64.dll` entry in `Cu
 >
 > For Linux user, please follow [Running on Linux](#running-on-linux) section for instruction.
 
-1. Download latest TinyPedal version from [Releases](https://github.com/TinyPedal/TinyPedal/releases) page, extract it into a clean folder, and run `tinypedal.exe`.
+1. Download the Windows x64 ZIP from [this fork's releases](https://github.com/Saturday-365/TinyPedal/releases), extract it into a clean folder and run `tinypedal.exe`. To change languages, open **Config → Application → Language (Restart Required)**, save and restart the app.
 
 2. A tray icon will appear at system tray. If not shown, check hidden tray icon. `Right Click` on tray icon will bring up context menu.
 
@@ -122,7 +164,7 @@ Note, if game cannot generate `rFactor2SharedMemoryMapPlugin64.dll` entry in `Cu
 
 4. Overlay can be Locked or Unlocked by clicking `Lock Overlay` from tray menu. While Unlocked, click on overlay to drag around.
 
-5. Widgets can be Enabled or Disabled from `Widget` panel in main window. `Right Click` on tray icon and select `Config` to show main window if it is hidden.
+5. Enable **Sectors Pro** in the **Widget** panel and keep **Delta** enabled in **Module**. The original **Sectors** widget remains available independently. Right-click the tray icon and select **Config** to show the main window if hidden.
 
 6. To quit APP, `Right Click` on tray icon and select `Quit`; or, click `Overlay` menu from main window and select `Quit`.
 
@@ -132,9 +174,9 @@ Note, if game cannot generate `rFactor2SharedMemoryMapPlugin64.dll` entry in `Cu
 * [Python](https://www.python.org/) 3.8, 3.9, or 3.10
 * PySide2
 * psutil
-* [pyACCSharedMemory](https://github.com/s-victor/pyLMUSharedMemory)
-* [pyLMUSharedMemory](https://github.com/s-victor/pyLMUSharedMemory)
-* [pyRfactor2SharedMemory](https://github.com/s-victor/pyRfactor2SharedMemory)
+* [pyACCSharedMemory](https://github.com/TinyPedal/pyACCSharedMemory)
+* [pyLMUSharedMemory](https://github.com/TinyPedal/pyLMUSharedMemory)
+* [pyRfactor2SharedMemory](https://github.com/TinyPedal/pyRfactor2SharedMemory)
 
 > [!IMPORTANT]
 > Make sure to check Python version before installing additional dependencies.
@@ -148,7 +190,8 @@ Note, if game cannot generate `rFactor2SharedMemoryMapPlugin64.dll` entry in `Cu
 
 Use [Git](https://git-scm.com/) tool and run following command to clone TinyPedal source code alongside required submodules:
 ```sh
-git clone --recursive https://github.com/TinyPedal/TinyPedal.git
+git clone --recursive --branch feature/i18n https://github.com/Saturday-365/TinyPedal.git
+cd TinyPedal
 ```
 
 To update submodules, run command:
@@ -156,14 +199,16 @@ To update submodules, run command:
 git submodule update --init
 ```
 
-Since `master` branch is the development branch, it may not be stable for normal use. You may switch to specific released version instead, such as `v2.45.0`, run command:
+To use a specific bilingual release, check out its tag and update the submodules:
 ```sh
-git checkout tags/v2.45.0
+git checkout tags/v2.54.0-i18n.2
+git submodule update --init --recursive
 ```
 
 And to switch back to development branch, run:
 ```sh
-git checkout master
+git checkout feature/i18n
+git submodule update --init --recursive
 ```
 
 ### Setup development environment
